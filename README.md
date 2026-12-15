@@ -16,6 +16,8 @@ Right now that means **agent guardrails**: an AI agent that can issue a refund o
 
 **[OpenCool](https://github.com/ThrexeL/OpenCool)** — Open-source, local-only CPU cooling and hardware monitoring for Windows.
 
+**[Support Policy Auditor](https://agensi.io/skills/support-policy-auditor)** — An Agensi skill that audits a live AI customer-support agent against the brand's own policy pages. 75 questions, every wrong answer traced to the page it should have matched. USD 19.
+
 ---
 
 ### How I work
